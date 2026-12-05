@@ -1,6 +1,6 @@
 # Task: Cleaning Data (Titanic Dataset)
 
-**Intern: Mahima Barman | **Track:** Data Analytics | **Organisation:** Oasis Infobyte
+**Intern:** Mahima Barman | **Track:** Data Analytics | **Organisation:** Oasis Infobyte
 
 ## Objective
 Take a messy dataset and turn it into a clean, analysis-ready dataset, documenting every decision.
